@@ -1,0 +1,1 @@
+Program podczas korzystania z klawiatury komputerowej wykazuje niejednoznaczne ograniczenie w stosunku do ilości jednocześnie wciśniętych klawiszy. Wynika to jednak bezpośrednio z ograniczeń klawiatur komputerowych a nie samego programu, przy użyciu klawiatury MIDI takie ograniczenia nie występują.
